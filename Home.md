@@ -12,6 +12,7 @@ O **SongV** é um player de música para Android, 100% local, feito para quem se
 |---|---|
 | instalar o app e colocar minhas músicas | [[Instalação]] |
 | entender cada tela e botão | [[Guia de uso\|Guia-de-uso]] |
+| ouvir no computador ou tocar as músicas do celular nele | [[SongV no computador\|SongV-no-computador]] |
 | aproveitar a letra sincronizada, buscar e importar letras | [[Letras e legendas\|Letras-e-legendas]] |
 | traduzir letras e ver a pronúncia | [[Tradução]] |
 | saber como as capas e os álbuns são montados | [[Capas do álbum\|Capas-do-álbum]] |
