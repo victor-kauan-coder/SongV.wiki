@@ -5,7 +5,8 @@ O SongV também roda no **Windows**, como um player completo — e conversa com 
 ## O que ele faz
 
 - **Toca as músicas do computador**: a pasta Música (ou outra que você escolher), com capas, letras sincronizadas (SYLT embutido ou `.lrc` ao lado da música), busca sem acentos, álbuns, artistas, aleatório e repetir.
-- **Toca as músicas do celular**: com o celular conectado, aparece em **Bibliotecas** uma segunda biblioteca com as faixas dele. Capas, letras e o arquivo original vêm pela rede, cifrados.
+- **Toca as músicas do celular**: com o celular conectado, **Sua biblioteca** ganha os chips *Computador* e o nome do celular — é só trocar para ver e tocar as faixas dele. Capas, letras e o arquivo original vêm pela rede, cifrados.
+- **E o contrário também**: no celular, a **Biblioteca** ganha uma aba com o nome do computador, com as músicas dele para tocar ali mesmo, pelo Wi-Fi — sem copiar arquivos.
 - **Serve de saída de som para o celular**: no player do celular, **Tocar em…** › o nome do computador. O som sai no computador, com a capa e a letra (e a tradução) na tela grande. O celular continua no controle — play, fila, fone Bluetooth, timer — e volta a tocar nele mesmo sem parar a música.
 - **Mesmas personalizações do app**: cor de destaque, cor do fundo e os estilos Atual, Opaco, Fosco, Metálico e Vidro.
 
@@ -17,10 +18,9 @@ O SongV também roda no **Windows**, como um player completo — e conversa com 
 
 ## Ligar ao celular (uma vez)
 
-1. No computador: **Configurações › Celular › Parear** (fica aberto por 3 minutos).
-2. No celular: **Configurações › Computador › Tocar no computador** (ligue a opção).
-3. No player do celular, toque em **Tocar em…** e escolha o computador.
-4. Os dois mostram o **mesmo código de 6 dígitos**. Confira e confirme nos dois.
+1. No computador: clique no botão do celular no topo (ou menu **•••** › *Conectar um celular*) e em **Parear um celular** (fica aberto por 3 minutos).
+2. No celular: **Configurações › Computador**, ligue **Conectar ao computador** e toque no computador que aparecer — ou em **Adicionar pelo endereço** e digite o endereço mostrado no computador.
+3. Os dois mostram o **mesmo código de 6 dígitos**. Confira e confirme nos dois.
 
 Depois disso o celular reconecta sozinho quando você abre o app. Em **Configurações › Computador** dá para conectar, desconectar e esquecer computadores; no computador, em **Configurações › Celular**, dá para esquecer celulares.
 
