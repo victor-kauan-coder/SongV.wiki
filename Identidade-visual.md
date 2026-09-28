@@ -4,22 +4,26 @@
 
 A referência completa, com todos os tokens, está no [DESIGN.md](https://github.com/victor-kauan-coder/SongV/blob/main/DESIGN.md) do repositório.
 
-## O logo: o V é uma colcheia
+## O logo
 
-<img src="https://raw.githubusercontent.com/victor-kauan-coder/SongV/main/docs/imagens/logo.png" width="180" align="right" alt="Logo do SongV">
+<img src="https://raw.githubusercontent.com/victor-kauan-coder/SongV/main/docs/imagens/logo.png" width="180" align="right" alt="Ícone do SongV">
 
-O ícone é um **V caligráfico escrito numa partitura**:
+Um **V em fita laranja que também é uma nota**: o braço esquerdo, largo, dobra no vértice e sobe como a haste de uma colcheia, terminando na **bandeirola** curva. Três **barras de som** à esquerda dão o ritmo, e a dobra da fita tem uma sombra vermelho-escura que dá volume. O nome vem com "Song" em branco-gelo (azul-marinho em fundo claro) e o **V** no mesmo laranja em degradê.
 
-- o traço esquerdo é largo como o golpe de uma pena e afina ao descer;
-- o traço direito é a **haste** de uma nota, com a **bandeirola** de colcheia no topo;
-- o vértice do V é a **cabeça da nota**, apoiada na última linha do **pentagrama**;
-- um contorno na cor do fundo interrompe a pauta ao redor do V, como numa partitura impressa.
+<p><img src="https://raw.githubusercontent.com/victor-kauan-coder/SongV/main/docs/imagens/marca-horizontal.png" width="420" alt="SongV — versão horizontal"></p>
 
-Ele é um ícone **adaptativo** (a pauta fica no fundo e desliza sob o V nas animações do launcher), tem versão **monocromática** para os ícones temáticos do Android 13+ e uma silhueta para a notificação.
+| | Cor | |
+|---|---|---|
+| 🟧 | `#F26B38` | laranja principal |
+| 🟧 | `#FF8A3D` | laranja secundário |
+| ⬛ | `#121826` | azul-marinho (fundo do ícone) |
+| ⬜ | `#F7F4EE` | off-white |
+
+Os arquivos do app são recortados direto da arte original ([identidade.png](https://raw.githubusercontent.com/victor-kauan-coder/SongV/main/docs/imagens/identidade.png)) — mesmas formas, sombras e cores. Com outra cor de destaque, a marca dentro do app acompanha a cor escolhida mantendo as sombras.
 
 <br clear="right">
 
-## Cores
+## Cores do app
 
 | | Cor | Uso |
 |---|---|---|
